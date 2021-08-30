@@ -26,9 +26,7 @@ none
 
 ## Examples:
 
-Not a callable function
-
-
-
-Not a callable function
+```sqf
+[player,allUnits,allDeadMen,allPlayers,vehicles] call A3PE_fnc_hideServer;
+```
 
