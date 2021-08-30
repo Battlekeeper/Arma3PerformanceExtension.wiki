@@ -1,6 +1,6 @@
 ## Description:
 
-This function initializes addon options and key bindings. This script also starts looping over all players and calling **fn_hideServer.sqf** for all players who have the mod toggled on.
+This function initializes addon options and key bindings. This script also starts looping over all players and calling [A3PEInit.sqf](https://github.com/Battlekeeper/Arma3PerformanceExtension/wiki/A3PEInit.sqf) for all players who have the mod toggled on.
 
 ## Syntax:
 
