@@ -4,11 +4,21 @@ This function is normally called from [A3PEinit.sqf](https://github.com/Battleke
 
 ## Syntax:
 
-Not a callable function
+[player, unitsArray, deadUnitsArray, playersArray, vehiclesArray] call A3PE_fnc_hideServer;
 
 ## Parameters:
 
-Not a callable function
+1. **player - object**
+* player who you want to calculate what they can see
+2. **unitsArray - array**
+* Array of alive units that you want to calculate if the player can see
+3. **deadUnitsArray - array**
+* Array of dead units that you want to calculate if the player can see
+4. **playersArray - array**
+* Array of players that you want to calculate if the player can see
+5. **vehiclesArray - array**
+* Array of vehicles that you want to calculate if the player can see
+
 
 ## Return Value:
 
