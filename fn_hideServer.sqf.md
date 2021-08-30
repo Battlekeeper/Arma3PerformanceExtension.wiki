@@ -1,1 +1,1 @@
-# fn_hideServer.sqf
+fn_hideServer.sqf
