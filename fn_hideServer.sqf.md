@@ -22,7 +22,7 @@ This function is normally called from [A3PEinit.sqf](https://github.com/Battleke
 
 ## Return Value:
 
-Not a callable function
+none
 
 ## Examples:
 
