@@ -8,3 +8,4 @@ Documentation for functions and variables.
 * [fn_toggle.sqf](https://github.com/Battlekeeper/Arma3PerformanceExtension/wiki/fn_toggle.sqf)
 
 ## Variables
+* [Variables](https://github.com/Battlekeeper/Arma3PerformanceExtension/wiki/Variables)
